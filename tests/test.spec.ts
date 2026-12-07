@@ -19,13 +19,7 @@ await page.locator('#sunday').check()
 await page.locator('#monday').check()
 await page.locator('#monday').uncheck()
 await page.locator('#monday').check()
-<<<<<<< HEAD
-// await page.locator('#monday').check()
-// await page.locator('#wednesday').check()
-=======
-await page.locator('#monday').check()
-await page.locator('#wednesday').check()
->>>>>>> 6186c75 (rebase-test)
+
 
 await page.locator('#country').selectOption('India')
 await page.locator('//*[contains(text(),"Copy Text")]').dblclick()

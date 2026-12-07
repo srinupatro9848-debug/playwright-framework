@@ -20,7 +20,7 @@ await page.locator('#monday').check()
 await page.locator('#monday').uncheck()
 await page.locator('#monday').check()
 // await page.locator('#monday').check()
-await page.locator('#wednesday').check()
+// await page.locator('#wednesday').check()
 
 await page.locator('#country').selectOption('India')
 await page.locator('//*[contains(text(),"Copy Text")]').dblclick()
